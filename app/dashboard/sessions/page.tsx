@@ -74,9 +74,9 @@ export default function SessionsPage() {
             <p className="text-muted-foreground mb-4">
               No meditation sessions yet.
             </p>
-            <Button asChild>
-              <a href="/dashboard">Log your first session</a>
-            </Button>
+            <a href="/dashboard">
+              <Button>Log your first session</Button>
+            </a>
           </CardContent>
         </Card>
       ) : (
