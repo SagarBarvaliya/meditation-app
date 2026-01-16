@@ -35,8 +35,8 @@ export default function LoginPage() {
         const data = await response.json();
         setError(data.error || "Invalid email or password");
       } else {
-        // Redirect to home page after successful login
-        router.push("/");
+        // Redirect to dashboard after successful login
+        router.push("/dashboard");
         router.refresh();
       }
     } catch (err) {
